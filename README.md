@@ -1,17 +1,17 @@
 # Simple RTL-SDR FM Receiver
 
-A minimal, pure Python implementation of a Wideband FM (WBFM) software-defined radio receiver.
+A minimal WBFM software-defined radio built on NumPy/SciPy.
 
 ## Features
 
 *   **Hardware Support**: RTL-SDR (via `librtlsdr`).
 *   **DSP Chain**:
     *   Frequency shifting (mixing).
-    *   Stateful Polyphase Decimation (RF to IF to Audio).
+    *   Stateful FIR Anti-Alias Decimation (RF to IF to Audio).
     *   FM Demodulation (Conjugate multiply).
     *   De-emphasis filter (75µs).
-    *   Audio Low-Pass Filter (15kHz).
-*   **Audio Output**: Real-time audio via `PyAudio`.
+    *   Audio Low-Pass Filter (6th-order Butterworth IIR, 15 kHz).
+*   **Audio Output**: Live audio output via `PyAudio`.
 
 ## Prerequisites
 

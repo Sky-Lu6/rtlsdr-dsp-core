@@ -24,7 +24,7 @@ class RadioSource:
 class DSPProcessor:
     """
     Stateful Signal Processing Core.
-    Handles Mixing and Demodulation with continuous phase.
+    Handles mixing (continuous NCO phase) and FM demodulation (sample carryover across chunks).
     """
     def __init__(self):
         self.phase_accum = 0.0
